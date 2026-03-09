@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Admin Dashboard</h2>
+
+<form method="POST">
+<label>Background Color</label><br>
+<input type="text" name="bg_color" value="{{settings.bg_color}}"><br>
+
+<label>Heading Text</label><br>
+<input type="text" name="heading_text" value="{{settings.heading_text}}"><br>
+
+<button type="submit">Update</button>
+</form>
+
+<p><a href="/">Back to gallery</a></p>
+
+</div>
+
+</body>
+</html>
